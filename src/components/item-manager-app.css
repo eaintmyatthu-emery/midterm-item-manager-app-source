@@ -1,0 +1,91 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 20px; /* Header alignment */
+}
+
+/* Header */
+#h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Data area */
+#data-area {
+  margin-top: 10px;
+}
+
+/* Table basic style */
+.item-table {
+  border-collapse: collapse;
+  text-align: left;
+  width: 700px;
+}
+
+/* Table header + cells */
+.item-table th,
+.item-table td {
+  border-bottom: 1px solid black;
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+
+/* Column widths (optional but neat) */
+#col-item-id {
+  width: 60px;
+}
+
+#col-item-name {
+  width: 200px;
+}
+
+#col-item-category {
+  width: 120px;
+}
+
+#col-item-price {
+  width: 100px;
+}
+
+#col-item-action {
+  width: 80px;
+  text-align: center;
+}
+
+/* Inputs inside table */
+.item-table input,
+.item-table select {
+  width: 100%;
+  padding: 4px 6px;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+/* Add Item button */
+.item-table button {
+  background-color: #1976d2;   /* blue */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Hover effect (optional but nice) */
+.item-table button:hover {
+  background-color: #1565c0;
+}
+
+/* Icons */
+.item-table img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Error message */
+#error-message {
+  margin-top: 10px;
+  color: red;
+  font-weight: 500;
+}
